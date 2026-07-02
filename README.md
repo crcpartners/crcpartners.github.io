@@ -1,9 +1,17 @@
-# CRC Partners Web V2.3.1 - David corregido
+# CRC Partners Web V3.0 Final
 
-Cambio aplicado:
-- Se reemplazó únicamente la fotografía de David por una versión corregida, sin recorte indebido, sin texto incrustado y con fondo azul corporativo.
+Versión final con la fotografía corporativa de David integrada.
 
-No se modificaron logo, menú, textos, botones, colores, secciones, distribución general ni fotografía de Erick.
+## Cambio principal
 
-Commit sugerido:
-`V2.3.1 David corregido`
+- Se reemplazó `assets/img/david-casafranca.png` por la fotografía corporativa aprobada de David.
+- Se mantuvo el diseño, logo, menú, colores, botones, textos y fotografía de Erick.
+
+## Publicación
+
+1. Copiar `index.html`, `README.md` y la carpeta `assets` dentro de `Documentos/GitHub/crcpartners-web`.
+2. Reemplazar archivos.
+3. En GitHub Desktop:
+   Commit: `V3.0 fotografía corporativa de David`
+4. Push origin.
+5. Revisar con Ctrl + F5.
