@@ -1,17 +1,36 @@
-# CRC Partners Web V3.0 Final
+# CRC Partners Web V3.1
 
-Versión final con la fotografía corporativa de David integrada.
+Versión con ajustes finales de portada y sección de clientes.
 
-## Cambio principal
+## Cambios aplicados
 
-- Se reemplazó `assets/img/david-casafranca.png` por la fotografía corporativa aprobada de David.
-- Se mantuvo el diseño, logo, menú, colores, botones, textos y fotografía de Erick.
+1. Fotografía de David:
+   - subida ligeramente
+   - ampliada aproximadamente 10 %
+   - mejor ajuste de brillo, contraste y nitidez
+
+2. Fotografía de Erick:
+   - leve ajuste de presencia visual
+
+3. Clientes:
+   - incorporación de logotipos reales de 7 clientes
+   - diseño responsive para escritorio y móviles
+
+4. Se conserva:
+   - logo aprobado
+   - menú
+   - textos
+   - botones
+   - colores
+   - estructura general
 
 ## Publicación
 
-1. Copiar `index.html`, `README.md` y la carpeta `assets` dentro de `Documentos/GitHub/crcpartners-web`.
-2. Reemplazar archivos.
-3. En GitHub Desktop:
-   Commit: `V3.0 fotografía corporativa de David`
-4. Push origin.
-5. Revisar con Ctrl + F5.
+1. Descomprimir el ZIP.
+2. Copiar `index.html`, `README.md` y la carpeta `assets`.
+3. Pegar en `Documentos/GitHub/crcpartners-web`.
+4. Reemplazar archivos.
+5. En GitHub Desktop:
+   Commit: `V3.1 ajustes portada y clientes`
+6. Push origin.
+7. Revisar con Ctrl + F5.

@@ -353,3 +353,75 @@ linear-gradient(135deg,transparent,rgba(255,255,255,.28))}
 @media(max-width:1200px){.brand img{height:190px!important;max-width:560px!important;}.site-header{min-height:190px!important;}}
 @media(max-width:980px){.brand img{height:120px!important;max-width:400px!important;}.site-header{min-height:120px!important;}}
 @media(max-width:720px){.brand img{height:90px!important;max-width:300px!important;}.site-header{min-height:92px!important;}}
+
+
+/* ===== V3.1 - Ajustes portada y logos de clientes ===== */
+/* David: subir, ampliar ligeramente e integrar mejor dentro de la tarjeta */
+.david-card img{
+  transform: scale(1.10) translateY(-24px) !important;
+  transform-origin: center top !important;
+  object-position: center top !important;
+  filter: contrast(1.06) brightness(1.02) saturate(1.03) !important;
+}
+
+/* Erick: leve equilibrio de presencia visual */
+.erick-card img{
+  transform: scale(1.04) !important;
+  transform-origin: center bottom !important;
+}
+
+/* Clientes con logos reales */
+.client-logo-grid{
+  grid-template-columns: repeat(7, 1fr) !important;
+  gap: 18px !important;
+}
+
+.client-logo-card{
+  min-height: 190px !important;
+  padding: 18px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.client-logo-card img{
+  width: 100% !important;
+  max-width: 150px !important;
+  height: 76px !important;
+  object-fit: contain !important;
+  margin-bottom: 12px !important;
+  display: block !important;
+}
+
+.client-logo-card strong{
+  color: var(--navy) !important;
+  font-size: 15px !important;
+  line-height: 1.15 !important;
+}
+
+.client-logo-card small{
+  color: var(--muted) !important;
+  font-size: 12px !important;
+  margin-top: 6px !important;
+  line-height: 1.25 !important;
+}
+
+@media(max-width:1200px){
+  .client-logo-grid{
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+@media(max-width:720px){
+  .client-logo-grid{
+    grid-template-columns: 1fr !important;
+  }
+  .david-card img{
+    transform: scale(1.06) translateY(-12px) !important;
+  }
+  .erick-card img{
+    transform: scale(1.02) !important;
+  }
+}
