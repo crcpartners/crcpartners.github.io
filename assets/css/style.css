@@ -444,3 +444,15 @@ linear-gradient(135deg,transparent,rgba(255,255,255,.28))}
 .specialist-tags span{background:#edf4fb;color:var(--navy);border:1px solid #dce8f4;border-radius:999px;padding:8px 12px;font-size:13px;font-weight:800}
 @media(max-width:900px){.specialist-profile,.specialist-profile.reverse{grid-template-columns:1fr}.specialist-profile.reverse .specialist-photo,.specialist-profile.reverse .specialist-content{order:initial}.specialist-title h3{font-size:28px}}
 @media(max-width:520px){.specialist-profile{padding:20px}.specialist-photo{min-height:280px}.specialist-photo img{height:280px}}
+
+/* ===== V4.1 - Nosotros, Visión y Misión ===== */
+.about-expanded{background:linear-gradient(180deg,#ffffff 0%,#f7f9fc 100%)}
+.identity-grid{max-width:1180px;margin:0 auto 34px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.identity-card{background:#ffffff;border:1px solid #e7edf5;border-radius:26px;padding:32px;box-shadow:0 16px 40px rgba(6,28,53,.07);position:relative;overflow:hidden}
+.identity-card::after{content:"";position:absolute;right:-70px;top:-70px;width:180px;height:180px;border-radius:50%;background:rgba(216,161,59,.08)}
+.identity-wide{grid-column:1 / -1}
+.identity-icon{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px;box-shadow:0 12px 26px rgba(6,28,53,.16)}
+.identity-card h3{margin:0 0 16px;color:var(--navy);font-size:30px;line-height:1.1}
+.identity-card p{color:var(--muted);font-size:16px;margin:0 0 12px}
+.about-values{max-width:1180px;margin:26px auto 0}
+@media(max-width:850px){.identity-grid{grid-template-columns:1fr}.identity-wide{grid-column:auto}.identity-card{padding:24px}.identity-card h3{font-size:26px}}

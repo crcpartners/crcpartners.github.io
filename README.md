@@ -1,6 +1,6 @@
-# CRC Partners Web V4.0 - Nuestros Especialistas COMPLETO
+# CRC Partners Web V4.1 - Nosotros, Visión y Misión
 
-Sección “Nuestros Especialistas” insertada y verificada.
+Actualización de la sección Nosotros.
 
 Commit sugerido:
-`V4.0 especialistas completo`
+`V4.1 nosotros vision mision`
