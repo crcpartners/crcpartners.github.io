@@ -1,28 +1,14 @@
-# CRC Partners Web V3.1
+# CRC Partners Web V4.0 - Nuestros Especialistas
 
-Versión con ajustes finales de portada y sección de clientes.
+Versión con nueva sección profesional “Nuestros Especialistas”.
 
 ## Cambios aplicados
 
-1. Fotografía de David:
-   - subida ligeramente
-   - ampliada aproximadamente 10 %
-   - mejor ajuste de brillo, contraste y nitidez
-
-2. Fotografía de Erick:
-   - leve ajuste de presencia visual
-
-3. Clientes:
-   - incorporación de logotipos reales de 7 clientes
-   - diseño responsive para escritorio y móviles
-
-4. Se conserva:
-   - logo aprobado
-   - menú
-   - textos
-   - botones
-   - colores
-   - estructura general
+- Nueva sección “Nuestros Especialistas”.
+- Incorporación de Andrea Cragg Russo, Erick Casafranca Villarreal y David Casafranca García.
+- Diseño con tarjetas profesionales, etiquetas de especialidad y formato responsive.
+- Nuevo enlace “Especialistas” en el menú.
+- Se mantiene la portada, logo, colores y estructura aprobada.
 
 ## Publicación
 
@@ -31,6 +17,6 @@ Versión con ajustes finales de portada y sección de clientes.
 3. Pegar en `Documentos/GitHub/crcpartners-web`.
 4. Reemplazar archivos.
 5. En GitHub Desktop:
-   Commit: `V3.1 ajustes portada y clientes`
+   Commit: `V4.0 nuestros especialistas`
 6. Push origin.
 7. Revisar con Ctrl + F5.
