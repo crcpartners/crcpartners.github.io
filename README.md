@@ -1,26 +1,20 @@
-# CRC Partners Web V6.1 - Versión limpia final
+# CRC Partners Web V7 Premium
 
-Reconstrucción limpia del sitio con estructura profesional completa.
+Versión premium para presentación gerencial.
 
-## Orden de secciones
+## Incluye
 
-1. Inicio
-2. Nosotros
-3. Servicios
-4. Metodología
-5. Clientes
-6. Especialistas
-7. Contacto
-8. Footer
-
-## Correcciones
-
-- Se restauró la portada completa.
-- Se ubicó “¿Quiénes somos? / Visión / Misión” únicamente en Nosotros.
-- Especialistas queda antes de Contacto y Footer.
-- Se elimina la sensación de información repetida.
-- Se mantienen logo, fotografías, clientes, especialistas y estilos aprobados.
-- Se eliminan archivos ZIP sueltos del proyecto.
+- Recuperación del banner principal con mayor impacto visual.
+- Logo y encabezado con presencia corporativa.
+- Menú ordenado: Inicio, Nosotros, Servicios, Metodología, Clientes, Especialistas y Contacto.
+- Sección Nosotros con Quiénes somos, Visión y Misión.
+- Servicios ISO.
+- Metodología de trabajo.
+- Clientes con logotipos.
+- Nuestros especialistas.
+- Contacto y WhatsApp.
+- Corrección de contenido repetido.
+- Diseño responsive.
 
 Commit sugerido:
-`V6.1 version limpia final`
+`V7 premium presentacion gerencial`

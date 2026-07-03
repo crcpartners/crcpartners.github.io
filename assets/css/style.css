@@ -483,3 +483,167 @@ linear-gradient(135deg,transparent,rgba(255,255,255,.28))}
 @media(max-width:900px){.identity-grid{grid-template-columns:1fr}.identity-wide{grid-column:auto}.specialist-profile,.specialist-profile.reverse{grid-template-columns:1fr}.specialist-profile.reverse .specialist-photo,.specialist-profile.reverse .specialist-content{order:initial}.specialist-title h3{font-size:28px}}
 @media(max-width:720px){.client-logo-grid{grid-template-columns:1fr!important}}
 @media(max-width:520px){.identity-card{padding:24px}.identity-card h3{font-size:26px}.specialist-profile{padding:20px}.specialist-photo{min-height:280px}.specialist-photo img{height:280px}}
+
+
+/* ===== CRC PARTNERS V7 PREMIUM - diseño corporativo final ===== */
+:root{
+  --navy:#061c35;
+  --navy2:#0b315c;
+  --blue:#0e6ed0;
+  --gold:#d8a13b;
+  --green:#17b955;
+  --light:#f6f8fb;
+  --text:#102033;
+  --muted:#657184;
+  --white:#ffffff;
+  --shadow:0 20px 45px rgba(6,28,53,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.6;overflow-x:hidden}
+a{text-decoration:none}
+.topbar{height:38px;background:var(--navy);color:#fff;display:flex;align-items:center;gap:28px;padding:0 5%;font-size:14px}
+.topbar span{display:inline-flex;align-items:center;gap:8px;opacity:.95}
+.site-header{height:135px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:0 5%;position:sticky;top:0;z-index:50;box-shadow:0 10px 28px rgba(6,28,53,.08)}
+.brand img{height:170px!important;max-width:580px!important;width:auto;display:block}
+.main-nav{display:flex;align-items:center;gap:24px;text-transform:uppercase;font-size:14px;font-weight:900;letter-spacing:.02em}
+.main-nav a{color:var(--navy);position:relative;padding:8px 0}
+.main-nav a:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold);border-radius:8px;transition:.25s}
+.main-nav a:hover:after{width:100%}
+.whatsapp-header,.header-whatsapp{background:var(--green);color:#fff;display:flex;align-items:center;gap:11px;padding:13px 20px;border-radius:12px;box-shadow:0 14px 26px rgba(23,185,85,.25);font-weight:700;line-height:1.1;white-space:nowrap}
+.whatsapp-header i,.header-whatsapp i{font-size:30px}
+.menu-button{display:none;background:transparent;border:0;color:var(--navy);font-size:34px}
+
+.hero{min-height:650px;position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:52px 5% 0;overflow:hidden;background:
+linear-gradient(90deg,rgba(6,28,53,.98) 0%,rgba(6,28,53,.96) 40%,rgba(6,28,53,.86) 68%,rgba(6,28,53,.74) 100%),
+radial-gradient(circle at 72% 30%,rgba(255,255,255,.20),transparent 28%),
+linear-gradient(135deg,#061c35 0%,#082b52 55%,#0c3765 100%)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.12;background:repeating-linear-gradient(90deg,transparent 0 115px,rgba(255,255,255,.08) 116px 117px)}
+.hero-content,.hero-people{position:relative;z-index:2}
+.eyebrow,.section-heading span,.contact-card span{display:inline-block;color:var(--gold);font-weight:900;text-transform:uppercase;letter-spacing:.16em;font-size:14px;margin-bottom:12px}
+.hero h1{margin:0;color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:58px;line-height:1.04;letter-spacing:-.035em;max-width:760px}
+.hero p{color:rgba(255,255,255,.88);font-size:18px;max-width:690px;margin:22px 0 0}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;padding:16px 24px;font-weight:900}
+.btn-primary,.btn-green{background:var(--green);color:#fff;box-shadow:0 16px 30px rgba(23,185,85,.25)}
+.btn-outline{color:#fff;border:1px solid rgba(255,255,255,.55)}
+.hero-stats,.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:680px;margin-top:34px}
+.hero-stats div,.trust-row div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:18px;color:#fff}
+.hero-stats strong,.trust-row strong{display:block;font-size:30px;color:var(--gold);line-height:1}
+.hero-stats span,.trust-row span{font-size:13px;color:#fff}
+.hero-people{display:flex;align-items:flex-end;justify-content:center;gap:22px;min-height:560px}
+.person-card{position:relative;text-align:center;background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important}
+.person-card img{display:block;filter:drop-shadow(0 24px 32px rgba(0,0,0,.30))}
+.erick-card img{height:490px;width:auto;object-fit:contain}
+.david-card img{height:490px;width:345px;object-fit:cover;object-position:center top;border-radius:28px 28px 0 0;background:linear-gradient(180deg,#123b69,#061c35)}
+.person-card div{color:#fff;margin-top:-96px;position:relative;z-index:4;text-shadow:0 8px 18px rgba(0,0,0,.4)}
+.person-card div strong{font-family:Georgia,'Times New Roman',serif;font-size:26px;margin:0;color:#fff;display:block}
+.person-card div span{display:block;margin:4px auto 0;color:var(--gold);max-width:270px;line-height:1.25}
+.person-card div::after{content:"";display:block;width:80px;height:3px;background:var(--gold);margin:18px auto 0;border-radius:10px}
+
+.section{padding:80px 5%}
+.section-heading{text-align:center;max-width:900px;margin:0 auto 42px}
+.section-heading h2{margin:0;color:var(--navy);font-size:36px;line-height:1.15}
+.section-heading p{color:var(--muted);font-size:18px}
+.light-heading h2,.light-heading p{color:#fff}
+
+.about-expanded{background:linear-gradient(180deg,#ffffff 0%,#f7f9fc 100%)}
+.identity-grid{max-width:1180px;margin:0 auto 34px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.identity-card{background:#ffffff;border:1px solid #e7edf5;border-radius:26px;padding:32px;box-shadow:0 16px 40px rgba(6,28,53,.07);position:relative;overflow:hidden}
+.identity-card::after{content:"";position:absolute;right:-70px;top:-70px;width:180px;height:180px;border-radius:50%;background:rgba(216,161,59,.08)}
+.identity-wide{grid-column:1 / -1}
+.identity-icon{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px;box-shadow:0 12px 26px rgba(6,28,53,.16)}
+.identity-card h3{margin:0 0 16px;color:var(--navy);font-size:30px;line-height:1.1}
+.identity-card p{color:var(--muted);font-size:16px;margin:0 0 12px}
+.value-grid,.services-grid,.client-grid{display:grid;gap:24px}
+.value-grid{grid-template-columns:repeat(3,1fr);max-width:1180px;margin:26px auto 0}
+.value-card,.service-card,.client-card{background:#fff;border:1px solid #e7edf5;border-radius:22px;padding:30px;box-shadow:0 14px 38px rgba(6,28,53,.07);transition:.25s}
+.value-card:hover,.service-card:hover,.client-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.value-card i,.service-card i{font-size:38px;color:var(--gold)}
+.value-card h3,.service-card h3{color:var(--navy);margin:18px 0 8px}
+.value-card p,.service-card p{color:var(--muted);margin:0}
+.services{background:var(--navy)}
+.services-grid{grid-template-columns:repeat(3,1fr)}
+.service-card i{color:var(--blue)}
+.methodology{background:#f7f9fc}
+.steps{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.step{background:#fff;border:1px solid #e7edf5;border-radius:22px;padding:26px;box-shadow:0 14px 32px rgba(6,28,53,.06)}
+.step strong{display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;border-radius:50%;background:var(--navy);color:#fff;margin-bottom:18px}
+.step h3{color:var(--navy);margin:0 0 8px;font-size:18px}
+.step p{color:var(--muted);margin:0;font-size:14px}
+.clients{background:#fff}
+.client-logo-grid{grid-template-columns:repeat(7,1fr)!important;gap:18px!important}
+.client-logo-card{min-height:190px!important;padding:18px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;text-align:center!important}
+.client-logo-card img{width:100%!important;max-width:150px!important;height:76px!important;object-fit:contain!important;margin-bottom:12px!important;display:block!important}
+.client-logo-card strong{color:var(--navy)!important;font-size:15px!important;line-height:1.15!important}
+.client-logo-card small{color:var(--muted)!important;font-size:12px!important;margin-top:6px!important;line-height:1.25!important}
+
+.specialists-section{background:#f7f9fc;padding-top:90px;padding-bottom:90px}
+.specialist-list{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:34px}
+.specialist-profile{background:#fff;border:1px solid #e7edf5;border-radius:28px;box-shadow:0 18px 45px rgba(6,28,53,.08);padding:30px;display:grid;grid-template-columns:280px 1fr;gap:34px;align-items:center;overflow:hidden;position:relative}
+.specialist-profile::before{content:"";position:absolute;left:0;top:0;width:7px;height:100%;background:linear-gradient(180deg,var(--gold),var(--blue))}
+.specialist-profile.reverse{grid-template-columns:1fr 280px}
+.specialist-profile.reverse .specialist-photo{order:2}
+.specialist-profile.reverse .specialist-content{order:1}
+.specialist-photo{background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:22px;min-height:330px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;box-shadow:0 18px 35px rgba(6,28,53,.18)}
+.specialist-photo img{width:100%;height:330px;object-fit:cover;object-position:center top;display:block}
+.erick-specialist-photo img{object-fit:contain;background:linear-gradient(135deg,var(--navy),var(--navy2));padding-top:18px}
+.specialist-title span{display:inline-block;color:var(--gold);text-transform:uppercase;font-weight:900;font-size:12px;letter-spacing:.14em;margin-bottom:8px}
+.specialist-title h3{margin:0 0 16px;color:var(--navy);font-size:34px;line-height:1.08}
+.specialist-content p{color:var(--muted);font-size:16px;margin:0 0 13px}
+.specialist-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.specialist-tags span{background:#edf4fb;color:var(--navy);border:1px solid #dce8f4;border-radius:999px;padding:8px 12px;font-size:13px;font-weight:800}
+.contact-section{background:#fff}
+.contact-card{max-width:1180px;margin:0 auto;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:30px;padding:46px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;box-shadow:var(--shadow)}
+.contact-card h2{font-size:36px;line-height:1.12;margin:0;color:#fff}
+.contact-card p{color:rgba(255,255,255,.85);font-size:18px}
+.footer{background:#061c35;color:#d8e4f0;padding:34px 5%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer p{margin:5px 0;color:#b8c7d8}
+.floating-whatsapp{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;z-index:99;box-shadow:0 18px 35px rgba(23,185,85,.35)}
+.reveal{opacity:0;transform:translateY(22px);transition:.75s ease}
+.reveal.visible{opacity:1;transform:none}
+
+@media(max-width:1250px){
+  .brand img{height:138px!important;max-width:470px!important}
+  .main-nav{gap:16px;font-size:12px}
+  .hero h1{font-size:48px}
+  .erick-card img{height:420px}
+  .david-card img{height:420px;width:300px}
+  .client-logo-grid{grid-template-columns:repeat(4,1fr)!important}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:980px){
+  .topbar{display:none}
+  .site-header{height:100px}
+  .brand img{height:86px!important;max-width:310px!important}
+  .menu-button{display:block}
+  .main-nav{display:none}
+  .main-nav.open{display:flex;position:absolute;left:0;right:0;top:100px;background:#fff;flex-direction:column;padding:24px;box-shadow:0 18px 35px rgba(6,28,53,.12)}
+  .whatsapp-header span{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:44px}
+  .hero-people{min-height:auto;padding-top:20px}
+  .services-grid,.value-grid,.identity-grid,.contact-card,.specialist-profile,.specialist-profile.reverse{grid-template-columns:1fr}
+  .specialist-profile.reverse .specialist-photo,.specialist-profile.reverse .specialist-content{order:initial}
+}
+@media(max-width:720px){
+  .site-header{height:86px;padding:0 4%}
+  .brand img{height:68px!important;max-width:245px!important}
+  .hero{padding:36px 5% 0}
+  .hero h1{font-size:37px}
+  .hero p{font-size:17px}
+  .hero-actions{flex-direction:column}
+  .btn{width:100%}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-people{flex-direction:row;gap:5px;align-items:flex-end}
+  .erick-card img{height:285px}
+  .david-card img{height:285px;width:205px}
+  .person-card div{margin-top:-70px}
+  .person-card div strong{font-size:15px}
+  .person-card div span{font-size:11px}
+  .section{padding:60px 5%}
+  .section-heading h2,.contact-card h2{font-size:30px}
+  .client-logo-grid,.steps{grid-template-columns:1fr!important}
+  .specialist-profile{padding:20px}
+  .specialist-photo{min-height:280px}
+  .specialist-photo img{height:280px}
+}
