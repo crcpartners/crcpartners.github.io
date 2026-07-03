@@ -1,6 +1,8 @@
-# CRC Partners Web V4.1 - Nosotros, Visión y Misión
+# CRC Partners Web V5.1 - Limpieza final
 
-Actualización de la sección Nosotros.
+Corrección aplicada:
+- Se eliminó la sección duplicada de “¿Quiénes somos? / Nuestra Visión / Nuestra Misión” que aparecía al final de la página.
+- Se mantiene la versión actual aprobada: portada, clientes, especialistas, contacto y estilos.
 
 Commit sugerido:
-`V4.1 nosotros vision mision`
+`V5.1 limpieza seccion duplicada`
