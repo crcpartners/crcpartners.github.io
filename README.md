@@ -1,15 +1,15 @@
-# CRC Partners Web V7.4 - Sticky Navigation
+# CRC Partners Web V8 Executive
 
-Corrección enfocada en mantener visible el menú de navegación.
+Versión corregida sobre el proyecto real enviado.
 
-## Cambios aplicados
+## Correcciones principales
 
-- El panel de opciones queda siempre visible en escritorio.
-- El encabezado queda fijo al hacer scroll.
-- En Android vertical, el botón de menú queda siempre accesible.
-- En Android horizontal, el menú se mantiene visible estilo escritorio.
-- Se ajustan los saltos de ancla para que el encabezado no tape los títulos.
-- Se conserva el diseño visual aprobado.
+- Menú principal siempre visible en escritorio.
+- En Android vertical, botón de menú siempre accesible.
+- En Android horizontal, menú visible estilo escritorio compacto.
+- Corrección del texto principal del hero para que no se corte en móvil.
+- Ajuste de anclas para que el header no tape títulos.
+- Se conserva diseño Premium y dirección corporativa.
 
 Commit sugerido:
-`V7.4 menu siempre visible`
+`V8 executive menu fijo android`
