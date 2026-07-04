@@ -591,3 +591,85 @@ section{scroll-margin-top:120px}
   .erick-card img{height:300px!important}
   .david-card img{height:300px!important;width:210px!important}
 }
+
+
+/* ===== CRC PARTNERS V7.3 - Corrección encuadre texto hero móvil ===== */
+
+/* Evita que el texto del hero se corte por la derecha en Android */
+@media(max-width:980px){
+  .hero{
+    grid-template-columns:1fr !important;
+    padding-left:6% !important;
+    padding-right:6% !important;
+  }
+
+  .hero-content{
+    width:100% !important;
+    max-width:100% !important;
+    padding-right:0 !important;
+    overflow:visible !important;
+  }
+
+  .hero-content h1,
+  .hero-content p,
+  .hero-content .eyebrow{
+    max-width:100% !important;
+    width:100% !important;
+    overflow-wrap:break-word !important;
+    word-break:normal !important;
+  }
+
+  .hero-content p{
+    font-size:16px !important;
+    line-height:1.58 !important;
+    margin-right:0 !important;
+    padding-right:2px !important;
+  }
+}
+
+/* Celulares verticales: mayor margen interno y texto más seguro */
+@media(max-width:560px){
+  .hero{
+    padding-left:7% !important;
+    padding-right:7% !important;
+  }
+
+  .hero-content p{
+    font-size:15.5px !important;
+    line-height:1.62 !important;
+  }
+
+  .hero h1{
+    font-size:30px !important;
+    line-height:1.12 !important;
+  }
+}
+
+/* Celular horizontal: reduce ligeramente ancho de imágenes para que no invadan texto */
+@media(max-width:980px) and (orientation:landscape){
+  .hero{
+    grid-template-columns:1.05fr .95fr !important;
+    column-gap:18px !important;
+    padding-left:5% !important;
+    padding-right:5% !important;
+  }
+
+  .hero-content{
+    max-width:100% !important;
+  }
+
+  .hero-content p{
+    max-width:96% !important;
+    font-size:14.5px !important;
+    line-height:1.5 !important;
+  }
+
+  .erick-card img{
+    height:285px !important;
+  }
+
+  .david-card img{
+    height:285px !important;
+    width:200px !important;
+  }
+}
