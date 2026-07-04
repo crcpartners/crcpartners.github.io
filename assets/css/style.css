@@ -1248,3 +1248,19 @@ section{
 @media(max-width:980px){
  .brand img{height:92px !important;max-width:280px !important;}
 }
+
+
+/* V10.3 Menú descriptivo */
+.menu-button{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:700;
+}
+.menu-button .menu-label{
+  font-size:14px;
+  letter-spacing:.4px;
+}
+.menu-button .menu-icon{
+  font-size:22px;
+}

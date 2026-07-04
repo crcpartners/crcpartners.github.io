@@ -20,3 +20,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+document.addEventListener("DOMContentLoaded",()=>{
+ const b=document.querySelector(".menu-button");
+ const n=document.querySelector(".main-nav");
+ if(b&&n){
+   b.addEventListener("click",()=>{
+      const open=n.classList.contains("open");
+      const label=b.querySelector(".menu-label");
+      const icon=b.querySelector(".menu-icon");
+      setTimeout(()=>{
+        if(n.classList.contains("open")){
+          if(label) label.textContent="CERRAR";
+          if(icon) icon.textContent="✕";
+        }else{
+          if(label) label.textContent="MENÚ";
+          if(icon) icon.textContent="☰";
+        }
+      },10);
+   });
+ }
+});
