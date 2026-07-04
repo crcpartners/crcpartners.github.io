@@ -1238,3 +1238,7 @@ section{
     bottom:16px !important;
   }
 }
+
+/* V10.1 Hero offset fix */
+.hero{padding-top:90px !important;}
+@media(max-width:980px){.hero{padding-top:120px !important;}}
