@@ -673,3 +673,107 @@ section{scroll-margin-top:120px}
     width:200px !important;
   }
 }
+
+
+/* ===== CRC PARTNERS V7.4 - Menú siempre visible PC y Android ===== */
+
+/* Header siempre visible */
+.site-header{
+  position:sticky !important;
+  top:0 !important;
+  z-index:999 !important;
+}
+
+/* La barra superior también queda fija arriba del header en escritorio */
+.topbar{
+  position:sticky !important;
+  top:0 !important;
+  z-index:1000 !important;
+}
+
+/* Cuando topbar y header son sticky, el header debe quedar debajo de la topbar */
+.topbar + .site-header{
+  top:38px !important;
+}
+
+/* Evita que los saltos del menú tapen los títulos */
+section{
+  scroll-margin-top:190px !important;
+}
+
+/* Menú móvil siempre accesible */
+@media(max-width:980px){
+  .topbar{
+    display:none !important;
+  }
+
+  .site-header{
+    position:sticky !important;
+    top:0 !important;
+    z-index:1000 !important;
+    background:#ffffff !important;
+    box-shadow:0 12px 30px rgba(6,28,53,.14) !important;
+  }
+
+  section{
+    scroll-margin-top:110px !important;
+  }
+
+  .menu-button{
+    display:block !important;
+    cursor:pointer !important;
+  }
+
+  .main-nav.open{
+    position:absolute !important;
+    top:100% !important;
+    left:0 !important;
+    right:0 !important;
+    z-index:1001 !important;
+    background:#ffffff !important;
+  }
+}
+
+/* En Android horizontal mantenemos la navegación siempre visible como escritorio */
+@media(max-width:980px) and (orientation:landscape){
+  .topbar{
+    display:flex !important;
+    position:sticky !important;
+    top:0 !important;
+    z-index:1000 !important;
+  }
+
+  .site-header{
+    top:32px !important;
+  }
+
+  section{
+    scroll-margin-top:135px !important;
+  }
+
+  .main-nav{
+    display:flex !important;
+    gap:12px !important;
+    font-size:11px !important;
+  }
+
+  .menu-button{
+    display:none !important;
+  }
+
+  .whatsapp-header span,
+  .header-whatsapp span{
+    display:none !important;
+  }
+}
+
+/* En móviles verticales dejamos el botón menú siempre arriba */
+@media(max-width:560px){
+  .site-header{
+    min-height:78px !important;
+  }
+
+  section{
+    scroll-margin-top:92px !important;
+  }
+}

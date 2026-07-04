@@ -1,14 +1,15 @@
-# CRC Partners Web V7.3 - Mobile Hero Fix
+# CRC Partners Web V7.4 - Sticky Navigation
 
-Corrección enfocada en el inicio de la página para Android.
+Corrección enfocada en mantener visible el menú de navegación.
 
 ## Cambios aplicados
 
-- Se ajusta el ancho del texto principal del banner.
-- Se evita que el párrafo se corte por la derecha en móviles.
-- Se mejora el margen interno del hero en celular vertical.
-- Se ajusta la vista horizontal para que las imágenes no invadan el texto.
-- Se conserva el diseño de escritorio aprobado.
+- El panel de opciones queda siempre visible en escritorio.
+- El encabezado queda fijo al hacer scroll.
+- En Android vertical, el botón de menú queda siempre accesible.
+- En Android horizontal, el menú se mantiene visible estilo escritorio.
+- Se ajustan los saltos de ancla para que el encabezado no tape los títulos.
+- Se conserva el diseño visual aprobado.
 
 Commit sugerido:
-`V7.3 correccion texto inicio movil`
+`V7.4 menu siempre visible`
