@@ -1,20 +1,17 @@
-# CRC Partners Web V7 Premium
+# CRC Partners Web V7.1 Executive
 
-Versión premium para presentación gerencial.
+Versión ejecutiva para presentación gerencial.
 
-## Incluye
+## Cambios principales
 
-- Recuperación del banner principal con mayor impacto visual.
-- Logo y encabezado con presencia corporativa.
-- Menú ordenado: Inicio, Nosotros, Servicios, Metodología, Clientes, Especialistas y Contacto.
-- Sección Nosotros con Quiénes somos, Visión y Misión.
-- Servicios ISO.
-- Metodología de trabajo.
-- Clientes con logotipos.
-- Nuestros especialistas.
-- Contacto y WhatsApp.
-- Corrección de contenido repetido.
+- Se agrega dirección corporativa:
+  Jr. Víctor Larco Herrera 233, Magdalena del Mar - Lima, Perú.
+- Dirección incluida en barra superior, contacto y footer.
+- Portada corporativa premium.
+- Menú y logo con mayor presencia.
+- Especialistas, clientes, metodología y servicios en estructura limpia.
+- Sin duplicación de secciones.
 - Diseño responsive.
 
 Commit sugerido:
-`V7 premium presentacion gerencial`
+`V7.1 executive direccion corporativa`
