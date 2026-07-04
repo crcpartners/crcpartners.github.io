@@ -506,3 +506,88 @@ linear-gradient(135deg,transparent,rgba(255,255,255,.28))}
 @media(max-width:1250px){.brand img{height:138px!important;max-width:470px!important}.main-nav{gap:16px;font-size:12px}.hero h1{font-size:48px}.erick-card img{height:420px}.david-card img{height:420px;width:300px}.client-logo-grid{grid-template-columns:repeat(4,1fr)!important}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:980px){.topbar{display:none}.site-header{height:100px}.brand img{height:86px!important;max-width:310px!important}.menu-button{display:block}.main-nav{display:none}.main-nav.open{display:flex;position:absolute;left:0;right:0;top:100px;background:#fff;flex-direction:column;padding:24px;box-shadow:0 18px 35px rgba(6,28,53,.12)}.whatsapp-header span{display:none}.hero{grid-template-columns:1fr;min-height:auto;padding-top:44px}.hero-people{min-height:auto;padding-top:20px}.services-grid,.value-grid,.identity-grid,.contact-card,.specialist-profile,.specialist-profile.reverse{grid-template-columns:1fr}.specialist-profile.reverse .specialist-photo,.specialist-profile.reverse .specialist-content{order:initial}}
 @media(max-width:720px){.site-header{height:86px;padding:0 4%}.brand img{height:68px!important;max-width:245px!important}.hero{padding:36px 5% 0}.hero h1{font-size:37px}.hero p{font-size:17px}.hero-actions{flex-direction:column}.btn{width:100%}.hero-stats{grid-template-columns:1fr}.hero-people{flex-direction:row;gap:5px;align-items:flex-end}.erick-card img{height:285px}.david-card img{height:285px;width:205px}.person-card div{margin-top:-70px}.person-card div strong{font-size:15px}.person-card div span{font-size:11px}.section{padding:60px 5%}.section-heading h2,.contact-card h2{font-size:30px}.client-logo-grid,.steps{grid-template-columns:1fr!important}.specialist-profile{padding:20px}.specialist-photo{min-height:280px}.specialist-photo img{height:280px}}
+
+/* ===== CRC PARTNERS V7.2 - Optimización móvil Android ===== */
+html,body{max-width:100%;overflow-x:hidden}
+section{scroll-margin-top:120px}
+
+@media(max-width:980px){
+  .topbar{display:none!important}
+  .site-header{height:auto!important;min-height:92px!important;padding:10px 4%!important;gap:12px!important}
+  .brand img{height:82px!important;max-width:260px!important}
+  .menu-button{display:block!important;margin-left:auto}
+  .main-nav{display:none!important}
+  .main-nav.open{display:flex!important;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 5%;gap:14px;box-shadow:0 18px 35px rgba(6,28,53,.16);z-index:80}
+  .main-nav.open a{font-size:14px;width:100%;padding:8px 0}
+  .whatsapp-header,.header-whatsapp{padding:10px 12px!important;border-radius:10px!important}
+  .whatsapp-header span,.header-whatsapp span{display:none!important}
+
+  .hero{grid-template-columns:1fr!important;min-height:auto!important;padding:38px 5% 0!important;text-align:left}
+  .hero h1{font-size:38px!important;line-height:1.08!important;max-width:100%!important}
+  .hero p{font-size:17px!important;max-width:100%!important}
+  .hero-actions{flex-direction:column!important;width:100%!important}
+  .hero-actions .btn{width:100%!important;text-align:center}
+  .hero-stats,.trust-row{grid-template-columns:1fr!important;max-width:100%!important}
+
+  .hero-people{min-height:auto!important;padding-top:30px!important;justify-content:center!important;align-items:flex-end!important;gap:10px!important}
+  .erick-card img{height:330px!important}
+  .david-card img{height:330px!important;width:235px!important}
+  .person-card div{margin-top:-76px!important}
+  .person-card div strong{font-size:18px!important}
+  .person-card div span{font-size:12px!important;max-width:200px!important}
+
+  .section{padding:58px 5%!important}
+  .section-heading h2{font-size:30px!important}
+  .section-heading p{font-size:16px!important}
+
+  .identity-grid,.value-grid,.services-grid,.steps,.client-logo-grid,.specialist-profile,.specialist-profile.reverse,.contact-card{grid-template-columns:1fr!important}
+  .specialist-profile.reverse .specialist-photo,.specialist-profile.reverse .specialist-content{order:initial!important}
+  .identity-card,.value-card,.service-card,.client-card,.specialist-profile{padding:22px!important}
+
+  .client-logo-card{min-height:160px!important}
+  .client-logo-card img{height:72px!important;max-width:170px!important}
+
+  .specialist-photo{min-height:300px!important}
+  .specialist-photo img{height:300px!important}
+  .specialist-title h3{font-size:28px!important}
+
+  .contact-card{padding:30px!important}
+  .contact-card h2{font-size:30px!important}
+  .footer{flex-direction:column!important;text-align:left!important}
+}
+
+@media(max-width:560px){
+  .site-header{min-height:82px!important;padding:8px 4%!important}
+  .brand img{height:68px!important;max-width:225px!important}
+  .hero{padding-top:30px!important}
+  .hero h1{font-size:32px!important}
+  .hero p{font-size:16px!important}
+  .hero-people{gap:4px!important;overflow:visible!important}
+  .erick-card img{height:250px!important}
+  .david-card img{height:250px!important;width:178px!important}
+  .person-card div{margin-top:-62px!important}
+  .person-card div strong{font-size:14px!important}
+  .person-card div span{font-size:10.5px!important;max-width:150px!important}
+  .person-card div::after{width:50px!important;margin-top:10px!important}
+  .section{padding:48px 5%!important}
+  .section-heading h2,.contact-card h2{font-size:26px!important}
+  .identity-card h3,.specialist-title h3{font-size:24px!important}
+  .specialist-tags span{font-size:12px!important;padding:7px 10px!important}
+  .floating-whatsapp{width:54px!important;height:54px!important;font-size:28px!important;right:16px!important;bottom:16px!important}
+}
+
+@media(max-width:980px) and (orientation:landscape){
+  .topbar{display:flex!important;height:32px!important;font-size:12px!important;gap:18px!important;white-space:nowrap;overflow:hidden}
+  .site-header{min-height:86px!important}
+  .brand img{height:78px!important;max-width:260px!important}
+  .hero{grid-template-columns:1fr 1fr!important;padding:28px 5% 0!important}
+  .hero h1{font-size:34px!important}
+  .hero p{font-size:15px!important}
+  .hero-actions{flex-direction:row!important}
+  .hero-actions .btn{width:auto!important;padding:12px 16px!important;font-size:13px!important}
+  .hero-stats{grid-template-columns:repeat(3,1fr)!important;gap:8px!important;margin-top:20px!important}
+  .hero-stats div{padding:12px!important}
+  .hero-stats strong{font-size:22px!important}
+  .erick-card img{height:300px!important}
+  .david-card img{height:300px!important;width:210px!important}
+}
