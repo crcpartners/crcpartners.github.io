@@ -849,11 +849,11 @@ section{scroll-margin-top:190px!important}
 
 
 /* ============================================================
-   CRC PARTNERS V9 EXECUTIVE PREMIUM
-   Menú fijo, Android responsive, hero estable y presentación gerencial
+   CRC PARTNERS V10 EXECUTIVE PREMIUM
+   Versión maestra: header fijo real + Android responsive
    ============================================================ */
 
-html, body{
+html,body{
   max-width:100%;
   overflow-x:hidden;
 }
@@ -864,30 +864,51 @@ html{
 
 body{
   -webkit-text-size-adjust:100%;
+  padding-top:146px !important;
 }
 
-/* Header fijo en escritorio y móvil */
+/* Barra superior fija */
 .topbar{
-  position:sticky !important;
+  position:fixed !important;
   top:0 !important;
+  left:0 !important;
+  right:0 !important;
+  height:38px !important;
   z-index:10000 !important;
+  background:#061c35 !important;
 }
 
+/* Menú principal fijo real */
 .site-header{
-  position:sticky !important;
+  position:fixed !important;
   top:38px !important;
+  left:0 !important;
+  right:0 !important;
   z-index:9999 !important;
+  height:108px !important;
   background:#ffffff !important;
-  box-shadow:0 12px 30px rgba(6,28,53,.12) !important;
-  transition:box-shadow .25s ease, background .25s ease;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:28px !important;
+  padding:0 6% !important;
+  box-shadow:0 6px 22px rgba(6,28,53,.16) !important;
+  border-bottom:1px solid rgba(6,28,53,.08) !important;
 }
 
-/* Salto correcto al hacer clic en menú */
+/* Logo estable */
+.brand img{
+  height:92px !important;
+  width:auto !important;
+  display:block !important;
+}
+
+/* Anclas compensadas por header fijo */
 section{
-  scroll-margin-top:175px !important;
+  scroll-margin-top:168px !important;
 }
 
-/* Desktop: menú siempre visible */
+/* Menú escritorio */
 @media(min-width:981px){
   .menu-button{
     display:none !important;
@@ -899,7 +920,7 @@ section{
   }
 }
 
-/* Hero robusto */
+/* Hero estable */
 .hero{
   overflow:hidden !important;
 }
@@ -913,8 +934,22 @@ section{
   max-width:100% !important;
 }
 
-/* Android / tablet vertical */
+/* Indicador discreto para comprobar que cargó V10 */
+.footer::after{
+  content:"V10 Executive Premium";
+  display:block;
+  width:100%;
+  margin-top:14px;
+  font-size:11px;
+  color:rgba(255,255,255,.35);
+}
+
+/* Android / tablets verticales */
 @media(max-width:980px){
+  body{
+    padding-top:84px !important;
+  }
+
   .topbar{
     display:none !important;
   }
@@ -922,14 +957,14 @@ section{
   .site-header{
     top:0 !important;
     min-height:84px !important;
-    height:auto !important;
+    height:84px !important;
     padding:8px 4% !important;
     gap:10px !important;
   }
 
   .brand img{
-    height:68px !important;
-    max-width:220px !important;
+    height:66px !important;
+    max-width:215px !important;
     width:auto !important;
   }
 
@@ -957,7 +992,7 @@ section{
   .main-nav.open{
     display:flex !important;
     position:absolute !important;
-    top:100% !important;
+    top:84px !important;
     left:0 !important;
     right:0 !important;
     z-index:10001 !important;
@@ -967,6 +1002,7 @@ section{
     gap:0 !important;
     padding:14px 5% !important;
     box-shadow:0 18px 35px rgba(6,28,53,.16) !important;
+    border-top:1px solid #edf1f5 !important;
   }
 
   .main-nav.open a{
@@ -989,7 +1025,7 @@ section{
   }
 
   section{
-    scroll-margin-top:105px !important;
+    scroll-margin-top:92px !important;
   }
 
   .hero{
@@ -1091,14 +1127,14 @@ section{
   .specialist-profile.reverse .specialist-content{
     order:initial !important;
   }
-
-  .client-logo-card img{
-    max-width:170px !important;
-  }
 }
 
-/* Android horizontal: menú visible y compacto */
+/* Android horizontal */
 @media(max-width:980px) and (orientation:landscape){
+  body{
+    padding-top:110px !important;
+  }
+
   .topbar{
     display:flex !important;
     height:32px !important;
@@ -1111,6 +1147,7 @@ section{
   .site-header{
     top:32px !important;
     min-height:78px !important;
+    height:78px !important;
   }
 
   .brand img{
@@ -1135,7 +1172,7 @@ section{
   }
 
   section{
-    scroll-margin-top:125px !important;
+    scroll-margin-top:120px !important;
   }
 
   .hero{
