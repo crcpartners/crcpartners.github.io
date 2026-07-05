@@ -46,6 +46,10 @@
       <i class="bi bi-whatsapp"></i>
       <span>WhatsApp<br><strong>981 760 638</strong></span>
     </a>
+  
+    <button class="visit-exit-button" type="button" aria-label="Finalizar visita">
+      <span class="visit-exit-icon">🚪</span><span class="visit-exit-text">Finalizar visita</span>
+    </button>
   </header>
 
   <main>
@@ -222,6 +226,20 @@
   </footer>
 
   <a class="floating-whatsapp" href="https://wa.me/51981760638?text=Hola%20CRC%20Partners%2C%20deseo%20solicitar%20una%20evaluaci%C3%B3n%20virtual" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+  
+  <div class="visit-exit-modal" id="visitExitModal" aria-hidden="true">
+    <div class="visit-exit-box" role="dialog" aria-modal="true">
+      <button class="visit-exit-close" type="button" aria-label="Cerrar">×</button>
+      <div class="visit-exit-mark">✓</div>
+      <h2>Gracias por visitar Cragg Russo & Casafranca Partners</h2>
+      <p>Ha sido un placer recibir su visita.</p>
+      <div class="visit-exit-actions">
+        <a href="#inicio" class="visit-exit-home">Volver al inicio</a>
+        <button type="button" class="visit-exit-try-close">Cerrar pestaña</button>
+      </div>
+      <small>Si el navegador no permite cerrar la pestaña, puede cerrarla manualmente.</small>
+    </div>
+  </div>
   <script src="assets/js/script.js"></script>
 </body>
 </html>

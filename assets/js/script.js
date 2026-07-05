@@ -41,3 +41,6 @@ document.addEventListener("DOMContentLoaded",()=>{
    });
  }
 });
+
+// V10.4 Finalizar visita
+document.addEventListener("DOMContentLoaded",()=>{const b=document.querySelector(".visit-exit-button"),m=document.getElementById("visitExitModal"),x=document.querySelector(".visit-exit-close"),h=document.querySelector(".visit-exit-home"),c=document.querySelector(".visit-exit-try-close");const open=()=>{if(m){m.classList.add("open");m.setAttribute("aria-hidden","false")}},close=()=>{if(m){m.classList.remove("open");m.setAttribute("aria-hidden","true")}};if(b)b.addEventListener("click",open);if(x)x.addEventListener("click",close);if(h)h.addEventListener("click",close);if(m)m.addEventListener("click",e=>{if(e.target===m)close()});if(c)c.addEventListener("click",()=>{window.close();setTimeout(()=>alert("Si la pestaña no se cerró, puede cerrarla manualmente desde su navegador."),250)})});

@@ -1264,3 +1264,17 @@ section{
 .menu-button .menu-icon{
   font-size:22px;
 }
+
+/* V10.4 Finalizar visita */
+.visit-exit-button{display:inline-flex!important;align-items:center!important;gap:7px!important;border:1px solid rgba(6,28,53,.16)!important;background:#fff!important;color:#061c35!important;border-radius:12px!important;padding:11px 14px!important;font-weight:800!important;cursor:pointer!important;box-shadow:0 8px 18px rgba(6,28,53,.08)!important;white-space:nowrap!important}
+.visit-exit-modal{position:fixed;inset:0;background:rgba(6,28,53,.62);display:none;align-items:center;justify-content:center;z-index:20000;padding:22px}
+.visit-exit-modal.open{display:flex}
+.visit-exit-box{width:min(520px,100%);background:#fff;border-radius:26px;padding:34px;text-align:center;box-shadow:0 28px 70px rgba(0,0,0,.24);position:relative;border:1px solid #e7edf5}
+.visit-exit-close{position:absolute;right:16px;top:12px;border:0;background:transparent;font-size:32px;color:#657184;cursor:pointer}
+.visit-exit-mark{width:64px;height:64px;border-radius:50%;background:#17b955;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;margin:0 auto 18px}
+.visit-exit-box h2{margin:0 0 12px;color:#061c35;font-size:28px;line-height:1.15}.visit-exit-box p{color:#657184;margin:0 0 22px;font-size:16px}
+.visit-exit-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.visit-exit-home,.visit-exit-try-close{border:0;border-radius:12px;padding:13px 18px;font-weight:900;cursor:pointer;font-size:14px}
+.visit-exit-home{background:#17b955;color:#fff}.visit-exit-try-close{background:#061c35;color:#fff}.visit-exit-box small{display:block;color:#8a95a5;font-size:12px}
+@media(max-width:980px){.visit-exit-button{padding:10px 11px!important;font-size:0!important;min-width:44px!important;height:44px!important}.visit-exit-text{display:none!important}.visit-exit-icon{font-size:20px!important}.visit-exit-box{padding:28px 20px}.visit-exit-box h2{font-size:23px}}
+@media(max-width:420px){.visit-exit-actions{flex-direction:column}.visit-exit-home,.visit-exit-try-close{width:100%}}
