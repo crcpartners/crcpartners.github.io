@@ -1,16 +1,11 @@
-# CRC Partners Web V11.1 Executive Platinum
+# CRC Partners Web V11.2 Executive Platinum
 
-## Mejoras
+## Cambio principal
 
-- Pantalla de bienvenida premium.
-- Logotipo corporativo destacado.
-- Mensaje de posicionamiento:
-  - Consultoría ISO para Empresas Peruanas
-  - Orden · Cumplimiento · Mejora Continua
-- Botón para omitir presentación.
-- Música ambiental suave mediante WebAudio, activada solo por el usuario.
-- La presentación se muestra una vez por sesión.
+- Se agrega botón **Blog** en el menú principal.
+- El botón abre el blog actual de CRC Partners en Google Sites.
+- Compatible con PC y móvil.
 
 ## Commit sugerido
 
-`V11.1 Executive Platinum - Splash premium con música ambiental`
+`V11.2 Executive Platinum - Botón Blog`

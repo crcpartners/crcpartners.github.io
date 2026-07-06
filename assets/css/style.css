@@ -1390,3 +1390,17 @@ section{
   .crc-splash-actions{flex-direction:column;}
   .crc-splash-actions button{width:100%;}
 }
+
+
+/* V11.2 Botón Blog */
+.main-nav a[href*="crcpartners/blog"]{
+  color:#061c35 !important;
+}
+.main-nav a[href*="crcpartners/blog"]::after{
+  background:#d8a13b !important;
+}
+@media(max-width:980px){
+  .main-nav.open a[href*="crcpartners/blog"]{
+    font-weight:900 !important;
+  }
+}
