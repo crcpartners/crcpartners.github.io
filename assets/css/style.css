@@ -1279,3 +1279,114 @@ section{
 @media(max-width:980px){.visit-exit-button{padding:10px 11px!important;font-size:0!important;min-width:44px!important;height:44px!important}.visit-exit-text{display:none!important}.visit-exit-icon{font-size:20px!important}.visit-exit-box{padding:28px 20px}.visit-exit-box h2{font-size:23px}}
 @media(max-width:420px){.visit-exit-actions{flex-direction:column}.visit-exit-home,.visit-exit-try-close{width:100%}}
 .crc-splash{position:fixed;inset:0;background:#111;display:flex;align-items:center;justify-content:center;z-index:99999}.crc-splash-content{text-align:center;color:#fff}#skipSplash{margin-top:20px;padding:10px 18px}
+
+/* V11.1 Executive Platinum - Splash premium + música ambiental */
+.crc-splash{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:#061c35;
+}
+.crc-splash-bg{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(255,255,255,.12), transparent 28%),
+    linear-gradient(135deg, rgba(6,28,53,.98), rgba(8,23,42,.94)),
+    url('assets/img/hero-bg.jpg') center/cover no-repeat;
+  transform:scale(1.06);
+  animation:crcBgMove 6s ease forwards;
+}
+.crc-splash-bg::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.38);
+}
+.crc-splash-content{
+  position:relative;
+  text-align:center;
+  color:#fff;
+  padding:28px;
+  width:min(760px,92vw);
+  animation:crcSplashIn 1.15s ease both;
+}
+.crc-splash-logo-wrap{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:20px;
+}
+.crc-splash-logo{
+  width:min(430px,82vw);
+  max-height:260px;
+  object-fit:contain;
+  filter:drop-shadow(0 22px 45px rgba(0,0,0,.45));
+}
+.crc-splash-fallback{
+  display:none;
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:46px;
+  line-height:1.08;
+  margin:0;
+}
+.crc-splash-kicker{
+  color:#d8a13b;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  font-weight:900;
+  margin:10px 0 8px;
+  font-size:15px;
+}
+.crc-splash-tagline{
+  font-size:22px;
+  color:rgba(255,255,255,.9);
+  margin:0 0 26px;
+}
+.crc-splash-actions{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.crc-splash-actions button{
+  border:0;
+  border-radius:12px;
+  padding:13px 18px;
+  font-weight:900;
+  cursor:pointer;
+  box-shadow:0 14px 28px rgba(0,0,0,.18);
+}
+#enableAmbient{
+  background:#17b955;
+  color:#fff;
+}
+#skipSplash{
+  background:rgba(255,255,255,.14);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.32);
+}
+.crc-splash.hide{
+  opacity:0;
+  transition:opacity .75s ease;
+  pointer-events:none;
+}
+@keyframes crcSplashIn{
+  from{opacity:0; transform:translateY(18px) scale(.96);}
+  to{opacity:1; transform:translateY(0) scale(1);}
+}
+@keyframes crcBgMove{
+  from{transform:scale(1.1);}
+  to{transform:scale(1);}
+}
+@media(max-width:640px){
+  .crc-splash-fallback{font-size:32px;}
+  .crc-splash-kicker{font-size:12px;letter-spacing:.12em;}
+  .crc-splash-tagline{font-size:17px;}
+  .crc-splash-actions{flex-direction:column;}
+  .crc-splash-actions button{width:100%;}
+}

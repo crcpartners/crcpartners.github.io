@@ -17,7 +17,21 @@
   <meta property="og:locale" content="es_PE">
 </head>
 
-<body><div id="crcSplash" class="crc-splash"><div class="crc-splash-content"><h1>Cragg Russo & Casafranca Partners</h1><p>Consultoría ISO para Empresas Peruanas</p><button id="skipSplash">Omitir presentación</button></div></div>
+<body><div id="crcSplash" class="crc-splash">
+  <div class="crc-splash-bg"></div>
+  <div class="crc-splash-content">
+    <div class="crc-splash-logo-wrap">
+      <img src="assets/img/logo-crc.png" alt="Cragg Russo & Casafranca Partners" class="crc-splash-logo" onerror="this.style.display='none'; document.querySelector('.crc-splash-fallback').style.display='block';">
+      <h1 class="crc-splash-fallback">Cragg Russo &amp; Casafranca Partners</h1>
+    </div>
+    <p class="crc-splash-kicker">Consultoría ISO para Empresas Peruanas</p>
+    <p class="crc-splash-tagline">Orden · Cumplimiento · Mejora Continua</p>
+    <div class="crc-splash-actions">
+      <button id="enableAmbient" type="button">Activar música ambiental</button>
+      <button id="skipSplash" type="button">Omitir presentación</button>
+    </div>
+  </div>
+</div>
   <!-- CRC Partners V10 Executive Premium -->
   <div class="topbar">
     <span><i class="bi bi-geo-alt-fill"></i>Jr. Víctor Larco Herrera 233, Magdalena del Mar - Lima</span>
