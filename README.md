@@ -1,11 +1,6 @@
-# CRC Partners Web V11.2 Executive Platinum
+# CRC Partners Web V12 Executive Knowledge Center
 
-## Cambio principal
+Blog integrado dentro de la web, sin salir a Google Sites.
 
-- Se agrega botón **Blog** en el menú principal.
-- El botón abre el blog actual de CRC Partners en Google Sites.
-- Compatible con PC y móvil.
-
-## Commit sugerido
-
-`V11.2 Executive Platinum - Botón Blog`
+Commit sugerido:
+`V12 Executive Knowledge Center - Blog interno`

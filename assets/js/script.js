@@ -123,3 +123,5 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setTimeout(hideSplash, 4500);
 });
+
+document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".knowledge-read").forEach(b=>b.addEventListener("click",()=>{let m=document.getElementById("article-"+b.dataset.article);if(m){m.classList.add("open");document.body.style.overflow="hidden"}}));document.querySelectorAll("[data-close-article]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".article-modal.open").forEach(m=>m.classList.remove("open"));document.body.style.overflow=""}));let s=document.getElementById("knowledgeSearch");if(s)s.addEventListener("input",()=>{let t=s.value.toLowerCase().trim();document.querySelectorAll(".knowledge-card").forEach(c=>c.classList.toggle("hidden",t&&!c.innerText.toLowerCase().includes(t)))})});
