@@ -127,7 +127,7 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".knowledge-read").forEach(b=>b.addEventListener("click",()=>{let m=document.getElementById("article-"+b.dataset.article);if(m){m.classList.add("open");document.body.style.overflow="hidden"}}));document.querySelectorAll("[data-close-article]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".article-modal.open").forEach(m=>m.classList.remove("open"));document.body.style.overflow=""}));let s=document.getElementById("knowledgeSearch");if(s)s.addEventListener("input",()=>{let t=s.value.toLowerCase().trim();document.querySelectorAll(".knowledge-card").forEach(c=>c.classList.toggle("hidden",t&&!c.innerText.toLowerCase().includes(t)))})});
 
 
-// CRC Partners V14.0 - Asistente ejecutivo conversacional
+// CRC Partners V15.0 - Recepción ejecutiva personalizada
  document.addEventListener("DOMContentLoaded", () => {
   const modal = document.getElementById("crcAssistant");
   if (!modal) return;
@@ -172,11 +172,25 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".kn
   modal.addEventListener("keydown",e=>{if(e.key==="Escape")closeAssistant();if(e.key==="Enter"&&current>0&&current<7){e.preventDefault();if(validate())showStep(current+1);}});
   document.getElementById("crcRequirement").addEventListener("input",e=>{charCount.textContent=e.target.value.length;});
   document.getElementById("crcSummaryToggle").addEventListener("click",e=>{const summary=document.getElementById("crcSummary");summary.classList.toggle("crc-summary-collapsed");e.currentTarget.classList.toggle("open");e.currentTarget.firstChild.textContent=summary.classList.contains("crc-summary-collapsed")?"Ver resumen de mis datos ":"Ocultar resumen ";});
+  const editDataBtn=document.getElementById("crcEditData");
+  if(editDataBtn) editDataBtn.addEventListener("click",()=>showStep(1));
   document.getElementById("crcSendWhatsApp").addEventListener("click",()=>{
     const consent=document.getElementById("crcConsent"), error=steps[8].querySelector(".crc-error");
     if(!consent.checked){error.textContent="Debe autorizar el uso de sus datos para enviar la consulta.";return;}
     error.textContent="";const v=values();
-    const message=`Hola David, estoy interesado(a) en los servicios de CRC Partners.\n\nNombre: ${v.name}\nEmpresa: ${v.company}\nCorreo: ${v.email}\nCelular: ${v.phone}\nCiudad: ${v.city}\nServicio: ${v.service}\n\nRequerimiento:\n${v.requirement}\n\nQuedo atento(a) a su comunicación. Muchas gracias.`;
+    const message=`Hola David.
+
+Soy ${v.name}, de ${v.company}. Acabo de completar la evaluación inicial en la página de CRC Partners y deseo conversar con usted sobre el siguiente servicio: ${v.service}.
+
+Datos registrados:
+Correo: ${v.email}
+Celular: ${v.phone}
+Ciudad: ${v.city}
+
+Mi requerimiento:
+${v.requirement}
+
+Quedo atento(a) a su comunicación. Muchas gracias.`
     window.open("https://wa.me/51981760638?text="+encodeURIComponent(message),"_blank","noopener");
   });
   showStep(0);

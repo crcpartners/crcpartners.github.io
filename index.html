@@ -280,14 +280,14 @@
   <a class="floating-whatsapp" href="#" data-open-crc-assistant target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
   
 
-  <!-- CRC Partners V14.0: Asistente ejecutivo conversacional -->
+  <!-- CRC Partners V15.0: Recepción ejecutiva personalizada -->
   <div class="crc-assistant" id="crcAssistant" aria-hidden="true">
     <div class="crc-assistant-backdrop" data-close-crc-assistant></div>
     <section class="crc-assistant-panel" role="dialog" aria-modal="true" aria-labelledby="crcAssistantTitle">
       <button class="crc-assistant-close" type="button" aria-label="Cerrar asistente" data-close-crc-assistant>×</button>
       <div class="crc-assistant-head">
-        <div class="crc-assistant-avatar"><img src="assets/img/logo-crc.png" alt="CRC Partners"></div>
-        <div><strong id="crcAssistantTitle">CRC Partners</strong><span><i class="crc-online-dot"></i> Asistente ejecutivo en línea</span></div>
+        <div class="crc-assistant-avatar crc-assistant-avatar-photo"><img src="assets/img/david-casafranca-asistente.jpg" alt="David Casafranca"></div>
+        <div><strong id="crcAssistantTitle">David Casafranca</strong><span><i class="crc-online-dot"></i> Consultor Comercial · CRC Partners</span></div>
       </div>
       <div class="crc-progress-wrap">
         <div class="crc-assistant-progress" aria-hidden="true"><span id="crcProgressBar"></span></div>
@@ -337,13 +337,25 @@
           <div class="crc-answer-box"><textarea id="crcRequirement" name="requirement" rows="5" maxlength="700" placeholder="Describa aquí su requerimiento" required></textarea><div class="crc-counter"><span id="crcCharCount">0</span>/700</div><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="8">
-          <div class="crc-finish-icon">✓</div>
-          <div class="crc-finish-copy"><h3>Excelente, <span data-crc-name>gracias</span>.</h3><p>Su información está lista. David Casafranca revisará personalmente su consulta.</p></div>
+          <div class="crc-executive-card">
+            <img class="crc-executive-photo" src="assets/img/david-casafranca-asistente.jpg" alt="David Casafranca, Consultor Comercial de CRC Partners">
+            <div class="crc-executive-info">
+              <span class="crc-executive-status"><i class="crc-online-dot"></i> Atención directa</span>
+              <h3>David Casafranca</h3>
+              <p>Consultor Comercial · CRC Partners</p>
+            </div>
+          </div>
+          <div class="crc-finish-copy crc-finish-copy-v15">
+            <h3>Excelente, <span data-crc-name>gracias</span>.</h3>
+            <p>Su solicitud ha sido registrada correctamente. Revisaré personalmente su requerimiento y me comunicaré con usted para brindarle una primera orientación.</p>
+            <p class="crc-meeting-note"><i class="bi bi-camera-video"></i> Si fuera necesario, coordinaremos una primera reunión virtual sin costo.</p>
+          </div>
           <button class="crc-summary-toggle" type="button" id="crcSummaryToggle">Ver resumen de mis datos <i class="bi bi-chevron-down"></i></button>
           <div class="crc-summary crc-summary-collapsed" id="crcSummary"></div>
           <label class="crc-consent"><input type="checkbox" id="crcConsent"> <span>Autorizo el uso de estos datos únicamente para atender mi consulta.</span></label>
           <p class="crc-error" aria-live="polite"></p>
-          <button class="crc-whatsapp" type="button" id="crcSendWhatsApp"><i class="bi bi-whatsapp"></i><span>Hablar con David Casafranca<small>Continuar por WhatsApp</small></span></button>
+          <button class="crc-whatsapp" type="button" id="crcSendWhatsApp"><i class="bi bi-whatsapp"></i><span>Enviar consulta por WhatsApp<small>Atención directa con David Casafranca</small></span></button>
+          <button class="crc-edit-data" type="button" id="crcEditData"><i class="bi bi-pencil-square"></i> Modificar información</button>
         </div>
       </div>
       <div class="crc-assistant-actions" id="crcAssistantActions">

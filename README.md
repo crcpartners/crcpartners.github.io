@@ -1,15 +1,14 @@
-# CRC Partners V14.0 – Asistente Ejecutivo Conversacional
+# CRC Partners V15.0 – Recepción Ejecutiva Personalizada
 
-Versión de prueba que conserva el sitio V13.1 e incorpora una experiencia tipo conversación antes de abrir WhatsApp.
+Esta versión incorpora una experiencia de atención más humana y corporativa:
 
-## Mejoras
-- Mensajes visuales tipo chat, una pregunta por pantalla.
-- Personalización usando el nombre del visitante.
-- Barra de progreso y porcentaje.
-- Indicador de tiempo estimado.
-- Contador de caracteres para el requerimiento.
-- Pantalla final más cálida y ejecutiva.
-- Resumen plegable de datos.
-- Botón “Hablar con David Casafranca”.
-- Validación de correo, teléfono y autorización de datos.
-- Envío al WhatsApp 981 760 638.
+- Fotografía profesional de David Casafranca en el encabezado y la pantalla final.
+- Identificación visible del consultor que atenderá la solicitud.
+- Mensaje final comercial y personalizado.
+- Resumen de datos plegable por defecto.
+- Botón principal “Enviar consulta por WhatsApp”.
+- Botón para modificar la información antes del envío.
+- Mensaje de WhatsApp redactado como conversación natural.
+- Compatible con computadoras y dispositivos móviles.
+
+Número de contacto configurado: +51 981 760 638.
