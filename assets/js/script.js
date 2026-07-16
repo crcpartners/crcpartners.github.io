@@ -126,112 +126,63 @@ document.addEventListener("DOMContentLoaded", () => {
 
 document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".knowledge-read").forEach(b=>b.addEventListener("click",()=>{let m=document.getElementById("article-"+b.dataset.article);if(m){m.classList.add("open");document.body.style.overflow="hidden"}}));document.querySelectorAll("[data-close-article]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".article-modal.open").forEach(m=>m.classList.remove("open"));document.body.style.overflow=""}));let s=document.getElementById("knowledgeSearch");if(s)s.addEventListener("input",()=>{let t=s.value.toLowerCase().trim();document.querySelectorAll(".knowledge-card").forEach(c=>c.classList.toggle("hidden",t&&!c.innerText.toLowerCase().includes(t)))})});
 
-// V13.0 Asistente Comercial: formulario guiado y envío por WhatsApp
- document.addEventListener("DOMContentLoaded", () => {
-  const modal = document.getElementById("crcAssistantModal");
-  const form = document.getElementById("crcAssistantForm");
-  if (!modal || !form) return;
 
-  const steps = [...form.querySelectorAll(".crc-assistant-step")];
-  const progress = document.getElementById("crcAssistantProgress");
-  const summary = document.getElementById("crcAssistantSummary");
+// CRC Partners V13.1 - Asistente comercial previo a WhatsApp
+document.addEventListener("DOMContentLoaded", () => {
+  const modal = document.getElementById("crcAssistant");
+  if (!modal) return;
+  const steps = [...modal.querySelectorAll(".crc-step")];
+  const actions = document.getElementById("crcAssistantActions");
+  const progress = document.getElementById("crcProgressBar");
+  const stepText = document.getElementById("crcStepText");
   let current = 0;
-
-  const fields = {
-    name: document.getElementById("crcName"),
-    company: document.getElementById("crcCompany"),
-    email: document.getElementById("crcEmail"),
-    phone: document.getElementById("crcPhone"),
-    city: document.getElementById("crcCity"),
-    requirement: document.getElementById("crcRequirement")
-  };
-
-  function showStep(index) {
-    current = Math.max(0, Math.min(index, steps.length - 1));
-    steps.forEach((step, i) => step.classList.toggle("active", i === current));
-    const pct = current === 0 ? 0 : Math.round((current / (steps.length - 1)) * 100);
-    if (progress) progress.style.width = `${pct}%`;
-    const firstInput = steps[current].querySelector("input:not([type=radio]):not([type=checkbox]), textarea");
-    if (firstInput) setTimeout(() => firstInput.focus(), 120);
-    if (current === steps.length - 1) buildSummary();
-  }
-
-  function openAssistant(event) {
-    if (event) event.preventDefault();
-    modal.classList.add("open");
-    modal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-    showStep(0);
-  }
-
-  function closeAssistant() {
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-  }
-
-  function errorFor(step, text) {
-    const error = step.querySelector(".crc-field-error");
-    if (error) error.textContent = text || "";
-  }
-
-  function validateStep(index) {
-    const step = steps[index];
-    errorFor(step, "");
-    const input = step.querySelector("input:not([type=radio]):not([type=checkbox]), textarea");
-    if (input) {
-      const value = input.value.trim();
-      if (!value) { errorFor(step, "Por favor, complete este dato para continuar."); input.focus(); return false; }
-      if (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) { errorFor(step, "Ingrese un correo electrónico válido."); input.focus(); return false; }
-      if (input.type === "tel" && value.replace(/\D/g, "").length < 7) { errorFor(step, "Ingrese un número celular válido."); input.focus(); return false; }
-    }
-    if (index === 6 && !form.querySelector('input[name="service"]:checked')) { errorFor(step, "Seleccione el servicio de su interés."); return false; }
-    return true;
-  }
-
-  function escapeHtml(value) {
-    return String(value).replace(/[&<>'"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[ch]));
-  }
-
-  function getData() {
-    return {
-      name: fields.name.value.trim(), company: fields.company.value.trim(), email: fields.email.value.trim(),
-      phone: fields.phone.value.trim(), city: fields.city.value.trim(),
-      service: form.querySelector('input[name="service"]:checked')?.value || "",
-      requirement: fields.requirement.value.trim()
-    };
-  }
-
-  function buildSummary() {
-    const d = getData();
-    summary.innerHTML = `<p><strong>Nombre:</strong> ${escapeHtml(d.name)}</p><p><strong>Empresa:</strong> ${escapeHtml(d.company)}</p><p><strong>Correo:</strong> ${escapeHtml(d.email)}</p><p><strong>Celular:</strong> ${escapeHtml(d.phone)}</p><p><strong>Ciudad:</strong> ${escapeHtml(d.city)}</p><p><strong>Servicio:</strong> ${escapeHtml(d.service)}</p><p><strong>Requerimiento:</strong><br>${escapeHtml(d.requirement).replace(/\n/g,"<br>")}</p>`;
-  }
-
-  document.querySelectorAll(".crc-assistant-open").forEach(link => link.addEventListener("click", openAssistant));
-  modal.querySelectorAll("[data-assistant-close]").forEach(el => el.addEventListener("click", closeAssistant));
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && modal.classList.contains("open")) closeAssistant(); });
-
-  form.querySelectorAll("[data-next]").forEach(btn => btn.addEventListener("click", () => {
-    if (current > 0 && !validateStep(current)) return;
-    showStep(current + 1);
-  }));
-  form.querySelectorAll("[data-prev]").forEach(btn => btn.addEventListener("click", () => showStep(current - 1)));
-
-  form.addEventListener("keydown", e => {
-    if (e.key === "Enter" && e.target.tagName !== "TEXTAREA" && current > 0 && current < steps.length - 1) {
-      e.preventDefault();
-      if (validateStep(current)) showStep(current + 1);
-    }
+  const fields = [null,"crcName","crcCompany","crcEmail","crcPhone","crcCity","crcService","crcRequirement"];
+  const values = () => ({
+    name: document.getElementById("crcName").value.trim(),
+    company: document.getElementById("crcCompany").value.trim(),
+    email: document.getElementById("crcEmail").value.trim(),
+    phone: document.getElementById("crcPhone").value.trim(),
+    city: document.getElementById("crcCity").value.trim(),
+    service: document.getElementById("crcService").value,
+    requirement: document.getElementById("crcRequirement").value.trim()
   });
-
-  form.addEventListener("submit", e => {
-    e.preventDefault();
-    const consent = document.getElementById("crcConsent");
-    const consentError = document.getElementById("crcConsentError");
-    if (!consent.checked) { consentError.textContent = "Debe autorizar el uso de sus datos para continuar."; return; }
-    consentError.textContent = "";
-    const d = getData();
-    const message = `Hola David, estoy interesado(a) en los servicios de CRC Partners.\n\n*DATOS DE CONTACTO*\nNombre: ${d.name}\nEmpresa: ${d.company}\nCorreo: ${d.email}\nCelular: ${d.phone}\nCiudad: ${d.city}\n\n*SERVICIO DE INTERÉS*\n${d.service}\n\n*REQUERIMIENTO*\n${d.requirement}\n\nQuedo atento(a) a su comunicación. Muchas gracias.`;
-    window.open(`https://wa.me/51981760638?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+  function showStep(index){
+    current=Math.max(0,Math.min(index,steps.length-1));
+    steps.forEach((s,i)=>s.classList.toggle("active",i===current));
+    progress.style.width=(current/(steps.length-1)*100)+"%";
+    stepText.textContent=current===0?"Inicio":current===steps.length-1?"Resumen":`Paso ${current} de ${steps.length-2}`;
+    actions.style.display=(current===0||current===steps.length-1)?"none":"flex";
+    if(current===steps.length-1) renderSummary();
+    const id=fields[current]; if(id) setTimeout(()=>document.getElementById(id).focus(),100);
+  }
+  function openAssistant(e){
+    if(e) e.preventDefault();
+    modal.classList.add("open"); modal.setAttribute("aria-hidden","false"); document.body.style.overflow="hidden"; showStep(0);
+  }
+  function closeAssistant(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true");document.body.style.overflow="";}
+  function validate(){
+    const id=fields[current]; if(!id) return true;
+    const el=document.getElementById(id); const error=steps[current].querySelector(".crc-error"); let msg="";
+    if(!el.value.trim()) msg="Por favor, complete este dato para continuar.";
+    else if(id==="crcEmail" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim())) msg="Ingrese un correo electrónico válido.";
+    else if(id==="crcPhone" && el.value.replace(/\D/g,"").length<7) msg="Ingrese un número celular válido.";
+    error.textContent=msg; return !msg;
+  }
+  function renderSummary(){
+    const v=values();
+    document.getElementById("crcSummary").textContent=`Nombre: ${v.name}\nEmpresa: ${v.company}\nCorreo: ${v.email}\nCelular: ${v.phone}\nCiudad: ${v.city}\nServicio: ${v.service}\n\nRequerimiento:\n${v.requirement}`;
+  }
+  document.querySelectorAll("[data-open-crc-assistant]").forEach(a=>a.addEventListener("click",openAssistant));
+  modal.querySelectorAll("[data-close-crc-assistant]").forEach(b=>b.addEventListener("click",closeAssistant));
+  modal.querySelectorAll("[data-next-crc]").forEach(b=>b.addEventListener("click",()=>{if(current===0||validate()) showStep(current+1);}));
+  modal.querySelectorAll("[data-prev-crc]").forEach(b=>b.addEventListener("click",()=>showStep(current-1)));
+  modal.addEventListener("keydown",e=>{if(e.key==="Escape")closeAssistant(); if(e.key==="Enter"&&current>0&&current<7){e.preventDefault();if(validate())showStep(current+1);}});
+  document.getElementById("crcSendWhatsApp").addEventListener("click",()=>{
+    const consent=document.getElementById("crcConsent"); const error=steps[8].querySelector(".crc-error");
+    if(!consent.checked){error.textContent="Debe autorizar el uso de sus datos para enviar la consulta.";return;}
+    error.textContent=""; const v=values();
+    const message=`Hola David, estoy interesado(a) en los servicios de CRC Partners.\n\nNombre: ${v.name}\nEmpresa: ${v.company}\nCorreo: ${v.email}\nCelular: ${v.phone}\nCiudad: ${v.city}\nServicio: ${v.service}\n\nRequerimiento:\n${v.requirement}\n\nQuedo atento(a) a su comunicación. Muchas gracias.`;
+    window.open("https://wa.me/51981760638?text="+encodeURIComponent(message),"_blank","noopener");
   });
+  showStep(0);
 });
