@@ -280,79 +280,76 @@
   <a class="floating-whatsapp" href="#" data-open-crc-assistant target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
   
 
-  <!-- CRC Partners V13.1: Asistente comercial previo a WhatsApp -->
+  <!-- CRC Partners V14.0: Asistente ejecutivo conversacional -->
   <div class="crc-assistant" id="crcAssistant" aria-hidden="true">
     <div class="crc-assistant-backdrop" data-close-crc-assistant></div>
     <section class="crc-assistant-panel" role="dialog" aria-modal="true" aria-labelledby="crcAssistantTitle">
       <button class="crc-assistant-close" type="button" aria-label="Cerrar asistente" data-close-crc-assistant>×</button>
       <div class="crc-assistant-head">
-        <img src="assets/img/logo-crc.png" alt="CRC Partners">
-        <div><strong>CRC Partners</strong><span>Asistente comercial</span></div>
+        <div class="crc-assistant-avatar"><img src="assets/img/logo-crc.png" alt="CRC Partners"></div>
+        <div><strong id="crcAssistantTitle">CRC Partners</strong><span><i class="crc-online-dot"></i> Asistente ejecutivo en línea</span></div>
       </div>
-      <div class="crc-assistant-progress" aria-hidden="true"><span id="crcProgressBar"></span></div>
+      <div class="crc-progress-wrap">
+        <div class="crc-assistant-progress" aria-hidden="true"><span id="crcProgressBar"></span></div>
+        <span id="crcProgressPercent">0%</span>
+      </div>
       <div class="crc-assistant-body">
         <div class="crc-step active" data-step="0">
-          <div class="crc-bubble">👋 Bienvenido a CRC Partners. Registrar su consulta tomará aproximadamente un minuto y luego podrá enviarla directamente por WhatsApp a David Casafranca.</div>
-          <button class="crc-primary" type="button" data-next-crc>Comenzar</button>
+          <div class="crc-chat-row">
+            <div class="crc-chat-avatar">CRC</div>
+            <div class="crc-chat-bubble">
+              <strong>¡Bienvenido a CRC Partners! 👋</strong>
+              <p>Soy el asistente virtual del área comercial. Registraré su consulta para que <b>David Casafranca</b> pueda atenderle personalmente.</p>
+              <small><i class="bi bi-clock"></i> Tiempo estimado: 1 minuto</small>
+            </div>
+          </div>
+          <button class="crc-primary crc-start" type="button" data-next-crc>Comenzar ahora</button>
         </div>
         <div class="crc-step" data-step="1">
-          <label for="crcName">¿Cuál es su nombre y apellido?</label>
-          <input id="crcName" name="name" autocomplete="name" maxlength="80" placeholder="Ejemplo: Juan Pérez" required>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>Para comenzar, ¿cuál es su nombre y apellido?</strong><p>Así podremos dirigirnos a usted correctamente.</p></div></div>
+          <div class="crc-answer-box"><input id="crcName" name="name" autocomplete="name" maxlength="80" placeholder="Ejemplo: Juan Pérez" required><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="2">
-          <label for="crcCompany">¿Qué empresa o institución representa?</label>
-          <input id="crcCompany" name="company" autocomplete="organization" maxlength="100" placeholder="Nombre de la empresa" required>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>Gracias, <span data-crc-name>estimado visitante</span>.</strong><p>¿Qué empresa o institución representa?</p></div></div>
+          <div class="crc-answer-box"><input id="crcCompany" name="company" autocomplete="organization" maxlength="100" placeholder="Nombre de la empresa" required><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="3">
-          <label for="crcEmail">¿Cuál es su correo electrónico?</label>
-          <input id="crcEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="nombre@empresa.com" required>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>Perfecto.</strong><p>¿Cuál es el mejor correo electrónico para enviarle información?</p></div></div>
+          <div class="crc-answer-box"><input id="crcEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="nombre@empresa.com" required><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="4">
-          <label for="crcPhone">¿Cuál es su número celular?</label>
-          <input id="crcPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Ejemplo: 999 999 999" required>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>Ahora indíquenos su número celular.</strong><p>Puede registrar el mismo número desde el que nos contactará.</p></div></div>
+          <div class="crc-answer-box"><input id="crcPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Ejemplo: 999 999 999" required><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="5">
-          <label for="crcCity">¿En qué ciudad se encuentra?</label>
-          <input id="crcCity" name="city" autocomplete="address-level2" maxlength="80" placeholder="Ejemplo: Lima" required>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>¿En qué ciudad se encuentra?</strong><p>Atendemos organizaciones en todo el Perú.</p></div></div>
+          <div class="crc-answer-box"><input id="crcCity" name="city" autocomplete="address-level2" maxlength="80" placeholder="Ejemplo: Lima" required><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="6">
-          <label for="crcService">¿Qué servicio le interesa?</label>
-          <select id="crcService" name="service" required>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>¿Qué servicio le interesa?</strong><p>Seleccione la alternativa más cercana a su necesidad.</p></div></div>
+          <div class="crc-answer-box"><select id="crcService" name="service" required>
             <option value="">Seleccione una opción</option>
-            <option>ISO 9001 - Gestión de la Calidad</option>
-            <option>ISO 14001 - Gestión Ambiental</option>
-            <option>ISO 45001 - Seguridad y Salud en el Trabajo</option>
-            <option>ISO 27001 - Seguridad de la Información</option>
-            <option>ISO 37001 - Gestión Antisoborno</option>
-            <option>ISO 22301 - Continuidad del Negocio</option>
-            <option>Auditoría interna</option>
-            <option>Capacitación</option>
-            <option>Otro requerimiento</option>
-          </select>
-          <p class="crc-error" aria-live="polite"></p>
+            <option>ISO 9001 - Gestión de la Calidad</option><option>ISO 14001 - Gestión Ambiental</option><option>ISO 45001 - Seguridad y Salud en el Trabajo</option><option>ISO 27001 - Seguridad de la Información</option><option>ISO 37001 - Gestión Antisoborno</option><option>ISO 22301 - Continuidad del Negocio</option><option>Auditoría interna</option><option>Capacitación</option><option>Otro requerimiento</option>
+          </select><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="7">
-          <label for="crcRequirement">Cuéntenos brevemente cuál es su requerimiento.</label>
-          <textarea id="crcRequirement" name="requirement" rows="5" maxlength="700" placeholder="Describa qué necesita y el objetivo de su empresa" required></textarea>
-          <p class="crc-error" aria-live="polite"></p>
+          <div class="crc-chat-row"><div class="crc-chat-avatar">CRC</div><div class="crc-chat-bubble"><strong>Cuéntenos brevemente qué necesita.</strong><p>Puede mencionar el objetivo, el plazo o cualquier detalle que considere importante.</p></div></div>
+          <div class="crc-answer-box"><textarea id="crcRequirement" name="requirement" rows="5" maxlength="700" placeholder="Describa aquí su requerimiento" required></textarea><div class="crc-counter"><span id="crcCharCount">0</span>/700</div><p class="crc-error" aria-live="polite"></p></div>
         </div>
         <div class="crc-step" data-step="8">
-          <div class="crc-bubble crc-success">✅ Gracias. Revise el resumen y continúe por WhatsApp para enviar su consulta.</div>
-          <div class="crc-summary" id="crcSummary"></div>
-          <label class="crc-consent"><input type="checkbox" id="crcConsent"> Autorizo el uso de estos datos únicamente para atender mi consulta.</label>
+          <div class="crc-finish-icon">✓</div>
+          <div class="crc-finish-copy"><h3>Excelente, <span data-crc-name>gracias</span>.</h3><p>Su información está lista. David Casafranca revisará personalmente su consulta.</p></div>
+          <button class="crc-summary-toggle" type="button" id="crcSummaryToggle">Ver resumen de mis datos <i class="bi bi-chevron-down"></i></button>
+          <div class="crc-summary crc-summary-collapsed" id="crcSummary"></div>
+          <label class="crc-consent"><input type="checkbox" id="crcConsent"> <span>Autorizo el uso de estos datos únicamente para atender mi consulta.</span></label>
           <p class="crc-error" aria-live="polite"></p>
-          <button class="crc-whatsapp" type="button" id="crcSendWhatsApp"><i class="bi bi-whatsapp"></i> Continuar por WhatsApp</button>
+          <button class="crc-whatsapp" type="button" id="crcSendWhatsApp"><i class="bi bi-whatsapp"></i><span>Hablar con David Casafranca<small>Continuar por WhatsApp</small></span></button>
         </div>
       </div>
       <div class="crc-assistant-actions" id="crcAssistantActions">
-        <button class="crc-secondary" type="button" data-prev-crc>Anterior</button>
+        <button class="crc-secondary" type="button" data-prev-crc><i class="bi bi-arrow-left"></i> Anterior</button>
         <span id="crcStepText">Inicio</span>
-        <button class="crc-primary" type="button" data-next-crc>Siguiente</button>
+        <button class="crc-primary" type="button" data-next-crc>Siguiente <i class="bi bi-arrow-right"></i></button>
       </div>
     </section>
   </div>

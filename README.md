@@ -1,15 +1,15 @@
-# CRC Partners Web V12.1 Executive Knowledge Center
+# CRC Partners V14.0 – Asistente Ejecutivo Conversacional
 
-## Cambio principal
+Versión de prueba que conserva el sitio V13.1 e incorpora una experiencia tipo conversación antes de abrir WhatsApp.
 
-- Se actualizan los artículos del Blog con lecturas completas.
-- Se reemplazan textos resumidos o recortados.
-- Se mantiene el Blog dentro de la misma página web.
-- Se mejora la lectura de artículos largos en PC y móvil.
-
-## Commit sugerido
-
-`V12.1 Executive Knowledge Center - Artículos completos`
-
-
-V13.1: Se incorpora asistente comercial previo a WhatsApp.
+## Mejoras
+- Mensajes visuales tipo chat, una pregunta por pantalla.
+- Personalización usando el nombre del visitante.
+- Barra de progreso y porcentaje.
+- Indicador de tiempo estimado.
+- Contador de caracteres para el requerimiento.
+- Pantalla final más cálida y ejecutiva.
+- Resumen plegable de datos.
+- Botón “Hablar con David Casafranca”.
+- Validación de correo, teléfono y autorización de datos.
+- Envío al WhatsApp 981 760 638.
